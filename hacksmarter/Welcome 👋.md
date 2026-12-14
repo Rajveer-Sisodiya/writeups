@@ -1,6 +1,3 @@
-
-# Welcome — Active Directory CTF Writeup
-*[[Cybersecurity Knowledge Base 🛡️|🏠 Home]] → [[17-Labs-and-CTF-Writeups 🧪 → [[HackSmarter 🎓]] → Welcome
 ![welcome-1](https://objectstorage.ap-mumbai-1.oraclecloud.com/n/bmliowvbzrso/b/ravansec-bucket/o/writeups/hacksmarter/welcome-1.png)
 
 > [!INFO] 🎯 Target Profile
